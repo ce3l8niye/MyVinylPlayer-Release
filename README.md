@@ -1,5 +1,3 @@
-# MyVinylPlayer-Release
-
 # MyVinylPlayer
 
 Android 向けのオフライン音楽プレイヤーです。  
